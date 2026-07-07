@@ -1,42 +1,66 @@
-# Placement Management System
+# 🎓 Placement Management System
 
-## 📖 About
+A **Spring Boot** backend application developed to manage the campus placement process by handling students, companies, and placement records efficiently.
 
-The Placement Management System is a Spring Boot backend application designed to manage students, companies, and placement activities efficiently.
-
-This project is being developed as part of my Spring Boot learning journey and will continue to grow with new features.
+> 🚧 **Project Status:** Under Development
 
 ---
 
-## 🚀 Features
+## 📖 About the Project
 
-- Student Management
-- Company Management
-- Placement Management
-- REST APIs
-- Database Integration
-- CRUD Operations
+This project is being built as part of my Spring Boot learning journey. It aims to automate placement management by providing REST APIs for managing students, companies, and placement activities.
 
 ---
 
-## 🛠️ Tech Stack
+## ✨ Current Features
+
+- 👨‍🎓 Student Management
+- 🌐 REST API Development
+- 💾 Database Integration
+- 🔄 CRUD Operations
+
+---
+
+## 🚀 Technologies Used
 
 - Java
 - Spring Boot
-- Hibernate
+- Hibernate (JPA)
 - Oracle SQL
 - Maven
-- Git
-- GitHub
+- Git & GitHub
 
 ---
 
-## 📌 Project Status
+## 📂 Project Structure
 
-🚧 Currently under development.
+```text
+src
+├── main
+│   ├── java
+│   └── resources
+├── test
+pom.xml
+```
+
+---
+
+## 🎯 Future Enhancements
+
+- Company Management
+- Placement Management
+- Authentication & Authorization
+- Role-Based Access Control
+- Exception Handling
+- Input Validation
+- Swagger API Documentation
+- Unit Testing
+- Docker Deployment
 
 ---
 
 ## 👩‍💻 Author
 
 **Busipoina Jyothika**
+
+Aspiring Java Backend Developer passionate about building scalable backend applications with Spring Boot.
