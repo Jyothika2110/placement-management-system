@@ -2,22 +2,27 @@
 
 A **Spring Boot** backend application developed to manage the campus placement process by handling students, companies, and placement records efficiently.
 
-> 🚧 **Project Status:** Under Development
+> 🚧 > ✅ Project Status: Completed 
 
 ---
 
 ## 📖 About the Project
 
-This project is being built as part of my Spring Boot learning journey. It aims to automate placement management by providing REST APIs for managing students, companies, and placement activities.
+The Placement Management System is a Spring Boot backend application designed to streamline campus placement activities by managing students, companies, and placement records through RESTful APIs. The project follows a layered architecture using Spring Boot, Spring Data JPA, Hibernate, and MySQL.
 
 ---
 
-## ✨ Current Features
+## ✨ Features
 
-- 👨‍🎓 Student Management
-- 🌐 REST API Development
-- 💾 Database Integration
-- 🔄 CRUD Operations
+- 👨‍🎓 Student Management (CRUD)
+- 🏢 Company Management (CRUD)
+- 🎯 Placement Management (CRUD)
+- 🌐 RESTful APIs
+- 💾 MySQL Database Integration
+- 🔄 Hibernate & Spring Data JPA
+- 📦 DTO Implementation
+- ⚠️ Global Exception Handling
+- 🏗️ Layered Architecture
 
 ---
 
@@ -25,22 +30,38 @@ This project is being built as part of my Spring Boot learning journey. It aims 
 
 - Java
 - Spring Boot
-- Hibernate (JPA)
-- Oracle SQL
+- Hibernate
+- Spring Data JPA
+- MySQL
 - Maven
-- Git & GitHub
+- Git
+- GitHub
+- Postman
 
 ---
 
-## 📂 Project Structure
+## 📁 Project Structure
 
 ```text
-src
-├── main
-│   ├── java
-│   └── resources
-├── test
-pom.xml
+placementmanagement
+│
+├── src
+│   ├── main
+│   │   ├── java
+│   │   │   └── com.jyothika.placementmanagement
+│   │   │       ├── controller
+│   │   │       ├── service
+│   │   │       ├── repository
+│   │   │       ├── entity
+│   │   │       ├── dto
+│   │   │       ├── exception
+│   │   │       └── PlacementmanagementApplication.java
+│   │   └── resources
+│   │       └── application.properties
+│   └── test
+│
+├── pom.xml
+└── README.md
 ```
 
 ---
@@ -58,6 +79,24 @@ pom.xml
 - Docker Deployment
 
 ---
+
+
+## 📷 API Testing
+
+The REST APIs were tested successfully using Postman.
+
+### Student API
+
+GET /students
+
+### Company API
+
+GET /companies
+
+### Placement API
+
+GET /placements
+
 
 ## 👩‍💻 Author
 
