@@ -1,28 +1,16 @@
-package com.jyothika.placementmanagement;
+package com.jyothika.placementmanagement.dto;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.Id;
-
-@Entity
-public class Student {
-
-    @Id
-    private int id;
+public class StudentDTO {
 
     private String name;
-
     private String course;
 
-    public Student() {
-
+    public StudentDTO() {
     }
 
-    public int getId() {
-        return id;
-    }
-
-    public void setId(int id) {
-        this.id = id;
+    public StudentDTO(String name, String course) {
+        this.name = name;
+        this.course = course;
     }
 
     public String getName() {
@@ -40,5 +28,4 @@ public class Student {
     public void setCourse(String course) {
         this.course = course;
     }
-
 }
